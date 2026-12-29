@@ -1,0 +1,35 @@
+[
+  {
+    "Author": "Tab",
+    "Name": "Dutyboard",
+    "InternalName": "Dutyboard",
+    "Punchline": "Party Finder Revamp",
+    "Description": "Party Finder Revamp",
+    "AssemblyVersion": "1.1.1.0",
+    "DalamudApiLevel": 15,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Tabased/ffxiv-plugins/main/plugins/DutyBoard/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Tabased/ffxiv-plugins/main/plugins/DutyBoard/latest.zip"
+  },
+  {
+    "Author": "Tab",
+    "Name": "Rollcall",
+    "InternalName": "Rollcall",
+    "Punchline": "Friend List Revamp",
+    "Description": "Friend List Revamp",
+    "AssemblyVersion": "1.1.7.0",
+    "DalamudApiLevel": 15,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Tabased/ffxiv-plugins/main/plugins/Rollcall/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Tabased/ffxiv-plugins/main/plugins/Rollcall/latest.zip"
+  },
+  {
+    "Author": "Tab",
+    "Name": "Satchel",
+    "InternalName": "Satchel",
+    "Punchline": "Inventory Revamp",
+    "Description": "Inventory Revamp",
+    "AssemblyVersion": "1.1.2.0",
+    "DalamudApiLevel": 15,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Tabased/ffxiv-plugins/main/plugins/Satchel/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Tabased/ffxiv-plugins/main/plugins/Satchel/latest.zip"
+  }
+]
